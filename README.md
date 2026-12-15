@@ -52,3 +52,7 @@ Aggiunta la dicitura di copyright bilingue nel footer e aggiornato il service wo
 © 2026 AldiMK2. Tutti i diritti riservati. / All rights reserved.
 
 Nessuna licenza open source è concessa. La pubblicazione del repository non costituisce di per sé un’autorizzazione generale al riutilizzo del codice.
+
+
+## Aggiornamento V0.19.3
+- Nuova icona ufficiale dell'app, in sostituzione della precedente icona con la V su sfondo verde.
