@@ -1,4 +1,4 @@
-const CACHE='volley-tactics-v0380-'+self.registration.scope;
+const CACHE='volley-tactics-v101-'+self.registration.scope;
 const ASSETS=['./','./index.html','./manifest.webmanifest','./icon.svg','./icon-192.png','./icon-512.png'];
 const urls=new Set(ASSETS.map(a=>new URL(a,self.registration.scope).href));
 self.addEventListener('install',e=>e.waitUntil(caches.open(CACHE).then(c=>c.addAll(ASSETS.map(a=>new Request(a,{cache:'reload'})))).then(()=>self.skipWaiting())));
